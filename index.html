@@ -112,10 +112,8 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 <script>
-  // =========================================================================
-  // QUAN TRỌNG: DÁN ĐƯỜNG LINK WEB APP GOOGLE APPS SCRIPT CỦA BẠN VÀO DƯỚI ĐÂY
-  // =========================================================================
-  const API_URL = 'https://script.google.com/macros/s/DÁN_MÃ_WEB_APP_CỦA_BẠN_VÀO_ĐÂY/exec';
+  // ĐÃ GẮN SẴN LINK WEB APP GOOGLE APPS SCRIPT CỦA BẠN
+  const API_URL = 'https://script.google.com/macros/s/AKfycbyWb8BzoI9jPhJWwpyPvSn3Y_bvdlRzl0HQp_wFpaOMAZH6gsR-Up_XTKfRvUVZ1uU/exec';
 
   let allFiles = [];
   let selectedCode = '';
@@ -158,7 +156,7 @@
       allFiles = json.data;
       renderFiles(allFiles);
     } catch (err) {
-      container.innerHTML = '<div class="col-12 text-center py-4 text-danger">Chưa kết nối được với dữ liệu (Hãy kiểm tra lại đường link API_URL trong code).</div>';
+      container.innerHTML = '<div class="col-12 text-center py-4 text-danger">Chưa kết nối được với dữ liệu (Hãy kiểm tra lại quyền truy cập Anyone của Web App).</div>';
     }
   }
 
